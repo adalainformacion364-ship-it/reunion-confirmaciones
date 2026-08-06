@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reunión Visa de Trabajo | ADALA</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Iconos -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<strong>ADALA</strong>
+
+</div>
+
+</header>
+
+
+<section class="hero">
+
+<div class="contenido">
+
+<div class="izquierda">
+
+<h3>
+
+Agencia Internacional de Certificación Laboral,
+Migración y Turismo
+
+</h3>
+
+<h1>
+
+Reunión
+
+<span>Visa de Trabajo</span>
+
+</h1>
+
+<button id="btnConfirmar">
+
+Confirmar asistencia ahora
+
+</button>
+
+</div>
+
+<div class="derecha">
+
+<div class="card">
+
+<h2>
+
+Información
+
+</h2>
+
+<div class="info">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<div>
+
+<h4>Fecha</h4>
+
+<p>12 Agosto 2026</p>
+
+</div>
+
+</div>
+
+<div class="info">
+
+<i class="fa-solid fa-clock"></i>
+
+<div>
+
+<h4>Hora</h4>
+
+<p>11:00 AM</p>
+
+</div>
+
+</div>
+
+<div class="info">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<div>
+
+<h4>Ubicación</h4>
+
+<p>
+
+Thomas Alva Edison #225
+
+<br>
+
+Col. Electricistas
+
+</p>
+
+</div>
+
+</div>
+
+<a class="btnMapa"
+
+href="https://maps.app.goo.gl/w4GrNyuuQGerU1MS9"
+
+target="_blank">
+
+Abrir ubicación
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     VENTANA DE CONFIRMACIÓN
+========================== -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-contenido">
+
+        <span class="cerrar" id="cerrarModal">&times;</span>
+
+        <h2>Confirmar asistencia</h2>
+
+        <p>Por favor complete la siguiente información.</p>
+
+        <form id="formulario">
+
+            <label>Nombre</label>
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Ingrese su nombre"
+                required>
+
+            <label>Apellidos</label>
+            <input
+                type="text"
+                id="apellidos"
+                placeholder="Ingrese sus apellidos"
+                required>
+
+            <label>¿Asistirá?</label>
+
+            <select id="asistencia">
+
+                <option value="Sí">Sí asistiré</option>
+
+                <option value="No">No asistiré</option>
+
+            </select>
+
+            <button type="submit" class="btnEnviar">
+
+                Confirmar
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
